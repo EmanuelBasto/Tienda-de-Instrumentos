@@ -1,0 +1,14 @@
+{
+  "name": "tienda-instrumentos",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "npm --prefix eco-tune-shop-main run dev",
+    "build": "npm --prefix eco-tune-shop-main run build",
+    "build:dev": "npm --prefix eco-tune-shop-main run build:dev",
+    "lint": "npm --prefix eco-tune-shop-main run lint",
+    "preview": "npm --prefix eco-tune-shop-main run preview",
+    "install": "npm --prefix eco-tune-shop-main install"
+  }
+}
+
